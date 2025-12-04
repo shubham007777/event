@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StarLite Events - Event Management</title>
+    <style>
+        body { margin:0; font-family: Arial, sans-serif; background:#f5f5f5; }
+        header { background-image:url("https://images.pexels.com/photos/587741/pexels-photo-587741.jpeg"); background-size:cover; background-position:center; padding:40px 10px; text-align:center; color:white; text-shadow:1px 1px 3px #000; }
+        header h1 { margin:0 0 6px; font-size:34px; }
+        header p { margin:0; font-size:15px; }
+        .nav { background:#222; text-align:center; padding:8px 0; }
+        .nav a { color:white; text-decoration:none; margin:0 15px; font-size:14px; }
+        .nav a:hover { text-decoration:underline; }
+        .container { width:90%; max-width:900px; margin:18px auto; background:white; padding:14px; box-sizing:border-box; }
+        h2 { margin:4px 0 10px; font-size:22px; color:#333; }
+        p { font-size:14px; line-height:1.6; }
+        .events-table { width:100%; border-collapse:collapse; font-size:14px; margin-top:6px; }
+        .events-table th, .events-table td { border:1px solid #ddd; padding:7px; text-align:left; }
+        .events-table th { background:#e3f2fd; }
+        .highlight { color:#d32f2f; font-weight:bold; }
+        .event-img { width:100%; max-height:220px; object-fit:cover; margin-top:8px; }
+        .booking-box { background:#f1f8e9; padding:10px; border-radius:4px; margin-top:6px; }
+        .booking-box label { font-size:13px; display:block; margin:5px 0 2px; }
+        .booking-box input, .booking-box select { width:100%; padding:6px; font-size:13px; border:1px solid #ccc; border-radius:3px; box-sizing:border-box; }
+        .booking-box button { margin-top:8px; padding:7px 15px; font-size:13px; border:none; border-radius:3px; background:#1976d2; color:white; cursor:pointer; }
+        .booking-box button:hover { background:#0d47a1; }
+        .test-card { background:#fafafa; border:1px solid #eee; padding:10px; margin-top:8px; border-radius:4px; }
+        .test-name { font-size:13px; font-weight:bold; margin-top:4px; }
+        .test-location { font-size:12px; color:#777; }
+        .gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:10px; }
+        .gallery img { width:100%; height:100px; object-fit:cover; }
+        footer { background:#222; color:white; text-align:center; font-size:12px; padding:10px 0; margin-top:18px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>StarLite Events</h1>
+        <p>Premium event management across India &mdash; weddings, corporates, concerts and more</p>
+    </header>
+    <div class="nav">
+        <a href="#events">Events</a>
+        <a href="#booking">Booking</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#gallery">Gallery</a>
+    </div>
+
+    <div class="container" id="events">
+        <h2>Upcoming & Signature Events</h2>
+        <p>We design and manage events in major Indian cities like Mumbai, Delhi, Bengaluru, Jaipur and Goa.</p>
+        <table class="events-table">
+            <tr>
+                <th>Event</th>
+                <th>City</th>
+                <th>Date</th>
+                <th>Starting Budget</th>
+            </tr>
+            <tr>
+                <td>Royal Destination Wedding</td>
+                <td>Jaipur</td>
+                <td>Jan 2026</td>
+                <td>₹12,00,000</td>
+            </tr>
+            <tr>
+                <td>Corporate Annual Meet</td>
+                <td>Mumbai</td>
+                <td>Feb 2026</td>
+                <td>₹3,50,000</td>
+            </tr>
+            <tr>
+                <td>College Cultural Fest Setup</td>
+                <td>Bengaluru</td>
+                <td>Mar 2026</td>
+                <td>₹1,80,000</td>
+            </tr>
+        </table>
+        <img class="event-img" src="https://images.pexels.com/photos/169211/pexels-photo-169211.jpeg" alt="Indian wedding event">
+        <hr>
+    </div>
+
+    <div class="container" id="booking">
+        <h2>Booking Information</h2>
+        <p>Share your event details and our planner will call you within 24 hours. We handle decor, venue, artists, catering and more anywhere in India.</p>
+        <div class="booking-box">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name">
+            <label>Mobile Number</label>
+            <input type="text" placeholder="+91-XXXXXXXXXX">
+            <label>Event Type</label>
+            <select>
+                <option>Wedding / Engagement</option>
+                <option>Corporate Event</option>
+                <option>Birthday / Private Party</option>
+                <option>College / School Function</option>
+                <option>Other Custom Event</option>
+            </select>
+            <label>City & Approx Budget (₹)</label>
+            <input type="text" placeholder="e.g. Delhi, ₹3,00,000">
+            <button>Submit Booking Enquiry</button>
+        </div>
+        <hr>
+    </div>
+
+    <div class="container" id="testimonials">
+        <h2>What Our Clients Say</h2>
+        <div class="test-card">
+            <p>&ldquo;StarLite Events handled our daughter&apos;s wedding in Udaipur so beautifully. From varmala to reception, every detail was perfect.&rdquo;</p>
+            <div class="test-name">Rohit &amp; Meera Gupta</div>
+            <div class="test-location">Udaipur, Rajasthan</div>
+        </div>
+        <div class="test-card">
+            <p>&ldquo;They managed our IT company&apos;s annual meet in Bengaluru with stage, sound, artists and awards. Very professional and on-time.&rdquo;</p>
+            <div class="test-name">Ankur Singh, HR Manager</div>
+            <div class="test-location">Bengaluru, Karnataka</div>
+        </div>
+        <div class="test-card">
+            <p>&ldquo;Our college fest looked like a live concert! Lights, DJ, anchors &mdash; students loved it. Totally worth the budget.&rdquo;</p>
+            <div class="test-name">Cultural Committee</div>
+            <div class="test-location">Pune, Maharashtra</div>
+        </div>
+        <hr>
+    </div>
+
+    <div class="container" id="gallery">
+        <h2>Event Highlights Gallery</h2>
+        <p>Some moments from weddings, corporate events and college fests managed by us.</p>
+        <div class="gallery">
+            <img src="https://images.pexels.com/photos/196652/pexels-photo-196652.jpeg" alt="Wedding stage">
+            <img src="https://images.pexels.com/photos/1449794/pexels-photo-1449794.jpeg" alt="Corporate conference hall">
+            <img src="https://images.pexels.com/photos/1190297/pexels-photo-1190297.jpeg" alt="Live music concert">
+            <img src="https://images.pexels.com/photos/2306279/pexels-photo-2306279.jpeg" alt="Decorated banquet hall">
+            <img src="https://images.pexels.com/photos/2306278/pexels-photo-2306278.jpeg" alt="Indian wedding decor">
+            <img src="https://images.pexels.com/photos/167636/pexels-photo-167636.jpeg" alt="Party lights">
+        </div>
+    </div>
+
+    <footer>
+        StarLite Events | Based in Mumbai | Call: +91-98989 12345 | Email: hello@starliteevents.in
+    </footer>
+</body>
+</html>
